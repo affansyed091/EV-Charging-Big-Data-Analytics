@@ -1,0 +1,59 @@
+PROJECT ENVIRONMENT SNAPSHOT
+Project directory: /workspaces/Final-Project
+Python: 3.11.18 (main, Dec 15 2026, 20:41:01) [Clang 23.1.3 ]
+Platform: Linux-6.8.0-1073-azure-x86_64-with-glibc2.39
+Machine: x86_64
+
+GIT BRANCH
+main
+
+LATEST COMMIT
+5128cc2 Add Hadoop Spark HDFS and privacy processing scripts
+
+GIT STATUS
+?? data/
+?? evidence/
+?? figures/idle_time_distribution.png
+?? figures/overstay_class_distribution.png
+?? figures/overstay_threshold_comparison.png
+?? prepare_report_inventory.py
+?? project_report_inventory.txt
+?? reports/daily_overstay_analysis.csv
+?? reports/financial_analysis_usd.csv
+?? reports/financial_summary_usd.csv
+?? reports/hourly_overstay_analysis.csv
+?? reports/monthly_overstay_analysis.csv
+?? reports/precharge_classification_results.csv
+?? reports/precharge_confusion_matrices.csv
+?? reports/precharge_regression_results.csv
+?? reports/station_cost_enrichment_summary.csv
+?? sql/
+?? src/12_evidence_snapshot.sh
+?? src/13_create_eda_charts.py
+?? src/14_precharge_models.py
+?? src/15_station_and_cost_enrichment.py
+?? src/16_spark_sql_analysis.py
+?? src/17_spark_sql_financial_analysis.py
+?? src/18_prepare_streaming_batches.py
+?? src/18_structured_streaming.py
+?? src/19_overstay_gradio.py
+?? src/20_idle_time_gradio.py
+?? src/21_create_powerbi_dataset.py
+?? "src/22_generate_report_evidence (1).py"
+?? src/22_generate_report_evidence.py
+?? src/precharge_gradio_common.py
+
+JAVA VERSION
+openjdk version "11.0.33.1" 2026-11-17
+OpenJDK Runtime Environment (build 11.0.33.1+1-post-1ubuntu1-24.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 11.0.33.1+1-post-1ubuntu1-24.04.1-Ubuntu, mixed mode, sharing)
+
+HADOOP VERSION
+bash: line 1: hadoop: command not found
+
+SPARK VERSION
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import pyspark; print(pyspark.__version__)
+    ^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'pyspark'

@@ -1,0 +1,10 @@
+Metric,Value
+Source sessions,259415
+Unique stations,47
+Sessions with valid unit price,257613
+Sessions with estimated electricity cost,257613
+USD sessions,257613
+Missing or non-USD currency sessions,1802
+USD unit-price outliers above 1 USD/kWh,1523
+Very low energy sessions at or below 0.1 kWh,1841
+Sessions with missing or invalid energy,0

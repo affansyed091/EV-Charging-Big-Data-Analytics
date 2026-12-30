@@ -1,0 +1,36 @@
+Column,Data_Type,Missing_Count,Unique_Values
+Station Name,object,0,47
+MAC Address,object,0,83
+Org Name,object,0,2
+Start Date,object,0,244798
+Start Time Zone,object,0,3
+End Date,object,0,244159
+End Time Zone,object,0,3
+Transaction Date (Pacific Time),object,209,240905
+Total Duration (hh:mm:ss),object,0,31025
+Charging Time (hh:mm:ss),object,0,22473
+Energy (kWh),float64,0,118061
+GHG Savings (kg),float64,0,15535
+Gasoline Savings (gallons),float64,0,6333
+Port Type,object,9,2
+Port Number,int64,0,2
+Plug Type,object,0,2
+EVSE ID,float64,78948,51
+Address 1,object,0,20
+City,object,0,1
+State/Province,object,0,1
+Postal Code,int64,0,3
+Country,object,0,1
+Latitude,float64,0,62
+Longitude,float64,0,64
+Currency,object,1788,4
+Fee,float64,0,1817
+Ended By,object,248,16
+Plug In Event Id,int64,0,36838
+Driver Postal Code,float64,8402,985
+User ID,object,7677,21441
+County,object,84665,2
+System S/N,float64,78948,81
+Model Number,object,78948,10
+Parsed Start Date,datetime64[ns],0,244798
+Year,int32,0,10

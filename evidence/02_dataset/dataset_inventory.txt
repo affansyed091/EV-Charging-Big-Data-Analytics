@@ -1,0 +1,172 @@
+DATASET AND REPORT FILE INVENTORY
+============================================================
+
+File: data/processed/charging_sessions_with_idle_time.csv
+Rows: 259415
+Columns (36): Station Name, MAC Address, Org Name, Start Date, Start Time Zone, End Date, End Time Zone, Transaction Date (Pacific Time), Total Duration (hh:mm:ss), Charging Time (hh:mm:ss), Energy (kWh), GHG Savings (kg), Gasoline Savings (gallons), Port Type, Port Number, Plug Type, EVSE ID, Address 1, City, State/Province, Postal Code, Country, Latitude, Longitude, Currency, Fee, Ended By, Plug In Event Id, Driver Postal Code, User ID, County, System S/N, Model Number, Total_Minutes, Charging_Minutes, Idle_Minutes
+Bytes: 98969774
+
+File: data/processed/ev_charging_enriched.csv
+Rows: 259415
+Columns (42): Station Name, MAC Address, Org Name, Start Date, Start Time Zone, End Date, End Time Zone, Transaction Date (Pacific Time), Total Duration (hh:mm:ss), Charging Time (hh:mm:ss), Energy (kWh), GHG Savings (kg), Gasoline Savings (gallons), Port Type, Port Number, Plug Type, EVSE ID, Address 1, City, State/Province, Postal Code, Country, Latitude, Longitude, Currency, Fee, Ended By, Plug In Event Id, Driver Postal Code, User ID, County, System S/N, Model Number, Unit_Price_Local_per_kWh, Unit_Price_USD_per_kWh, Season, Unit_Cost_Rate_USD_per_kWh, Estimated_Electricity_Cost_USD, Estimated_Profit_USD, Unit_Price_Outlier_Flag, Very_Low_Energy_Flag, Currency_Review_Flag
+Bytes: 109462573
+
+File: data/processed/ev_charging_model_data.csv
+Rows: 259357
+Columns (12): Station Name, Port Type, Plug Type, Charging_Minutes, Energy (kWh), Fee, Start_Hour, Day_of_Week, Month, Is_Weekend, Idle_Minutes, Overstay
+Bytes: 24704683
+
+File: data/processed/powerbi_dim_station.csv
+Rows: 47
+Columns (11): StationID, Station Name, Org Name, Address 1, City, State/Province, Postal Code, Country, Latitude, Longitude, County
+Bytes: 6894
+
+File: data/processed/powerbi_ev_sessions.csv
+Rows: 259411
+Columns (37): Session_Start, Session_End, Year, Month_Number, Month_Name, Day_Number, Day_Name, Start_Hour, Is_Weekend, Station Name, Port Type, Port Number, Plug Type, Model Number, City, State/Province, Country, Latitude, Longitude, Charging_Minutes, Total_Minutes, Idle_Minutes, Idle_Data_Valid, Overstay, Energy (kWh), Fee, Currency, Season, Unit_Price_Local_per_kWh, Unit_Price_USD_per_kWh, Unit_Cost_Rate_USD_per_kWh, Estimated_Electricity_Cost_USD, Estimated_Revenue_Cost_Difference_USD, Unit_Price_Outlier_Flag, Very_Low_Energy_Flag, Currency_Review_Flag, StationID
+Bytes: 85984559
+
+File: data/processed/station_details.csv
+Rows: 47
+Columns (10): Station Name, Org Name, Address 1, City, State/Province, Postal Code, Country, Latitude, Longitude, County
+Bytes: 6752
+
+File: data/raw/ChargePoint Data CY20Q4.csv
+Rows: 259415
+Columns (33): Station Name, MAC Address, Org Name, Start Date, Start Time Zone, End Date, End Time Zone, Transaction Date (Pacific Time), Total Duration (hh:mm:ss), Charging Time (hh:mm:ss), Energy (kWh), GHG Savings (kg), Gasoline Savings (gallons), Port Type, Port Number, Plug Type, EVSE ID, Address 1, City, State/Province, Postal Code, Country, Latitude, Longitude, Currency, Fee, Ended By, Plug In Event Id, Driver Postal Code, User ID, County, System S/N, Model Number
+Bytes: 85445823
+
+File: data/streaming/incoming/batch_001.csv
+Rows: 100
+Columns (6): station_name, charging_minutes, total_minutes, energy_kwh, fee, start_hour
+Bytes: 7268
+
+File: data/streaming/incoming/batch_002.csv
+Rows: 100
+Columns (6): station_name, charging_minutes, total_minutes, energy_kwh, fee, start_hour
+Bytes: 7277
+
+File: reports/classification_confusion_matrices.csv
+Rows: 2
+Columns (5): Model, True_Negatives, False_Positives, False_Negatives, True_Positives
+Bytes: 145
+
+File: reports/classification_model_comparison.csv
+Rows: 2
+Columns (6): Model, Accuracy, Precision, Recall, F1_Score, ROC_AUC
+Bytes: 276
+
+File: reports/daily_overstay_analysis.csv
+Rows: 7
+Columns (6): day_name, day_number, total_sessions, overstay_sessions, overstay_rate_percent, average_idle_minutes
+Bytes: 328
+
+File: reports/data_dictionary.csv
+Rows: 35
+Columns (4): Column, Data_Type, Missing_Count, Unique_Values
+Bytes: 988
+
+File: reports/feature_validation_classification.csv
+Rows: 2
+Columns (6): Experiment, Accuracy, Precision, Recall, F1, ROC_AUC
+Bytes: 264
+
+File: reports/feature_validation_regression.csv
+Rows: 2
+Columns (3): Experiment, MAE, R2
+Bytes: 120
+
+File: reports/financial_analysis_usd.csv
+Rows: 2
+Columns (7): Season, usd_sessions, estimated_revenue_usd, estimated_electricity_cost_usd, estimated_profit_usd, average_fee_per_kwh_usd, unit_price_outlier_sessions
+Bytes: 256
+
+File: reports/financial_summary_usd.csv
+Rows: 1
+Columns (6): usd_sessions, estimated_revenue_usd, estimated_electricity_cost_usd, estimated_profit_usd, unit_price_outlier_sessions, very_low_energy_sessions
+Bytes: 185
+
+File: reports/hourly_overstay_analysis.csv
+Rows: 24
+Columns (5): start_hour, total_sessions, overstay_sessions, overstay_rate_percent, average_idle_minutes
+Bytes: 680
+
+File: reports/missing_values.csv
+Rows: 33
+Columns (3): , Missing_Count, Missing_Percentage
+Bytes: 703
+
+File: reports/monthly_overstay_analysis.csv
+Rows: 12
+Columns (6): month_number, month_name, total_sessions, overstay_sessions, overstay_rate_percent, average_idle_minutes
+Bytes: 487
+
+File: reports/overstay_class_distribution.csv
+Rows: 2
+Columns (4): Class, Label, Count, Percentage
+Bytes: 80
+
+File: reports/overstay_threshold_comparison.csv
+Rows: 6
+Columns (4): Threshold_Minutes, Overstay_Count, Not_Overstay_Count, Overstay_Percentage
+Bytes: 202
+
+File: reports/precharge_classification_results.csv
+Rows: 4
+Columns (9): Evaluation, Model, Training_Rows, Testing_Rows, Accuracy, Precision, Recall, F1, ROC_AUC
+Bytes: 665
+
+File: reports/precharge_confusion_matrices.csv
+Rows: 4
+Columns (6): Evaluation, Model, TN, FP, FN, TP
+Bytes: 264
+
+File: reports/precharge_regression_results.csv
+Rows: 2
+Columns (9): Evaluation, Model, Training_Rows, Testing_Rows, Training_Target_99th_Percentile, MAE_Minutes, RMSE_Minutes, R2, Negative_Predictions
+Bytes: 396
+
+File: reports/random_forest_feature_importance.csv
+Rows: 57
+Columns (2): Feature, Importance
+Bytes: 3746
+
+File: reports/regression_model_results.csv
+Rows: 1
+Columns (4): Model, MAE_Minutes, RMSE_Minutes, R2_Score
+Bytes: 113
+
+File: reports/regression_prediction_sample.csv
+Rows: 1000
+Columns (2): Actual_Idle_Minutes, Predicted_Idle_Minutes
+Bytes: 35942
+
+File: reports/regression_residuals.csv
+Rows: 51872
+Columns (3): Actual_Idle_Minutes, Predicted_Idle_Minutes, Residual
+Bytes: 2854450
+
+File: reports/station_cost_enrichment_summary.csv
+Rows: 9
+Columns (2): Metric, Value
+Bytes: 340
+
+File: reports/temporal_baseline_comparison.csv
+Rows: 3
+Columns (7): Experiment, Accuracy, Balanced_Accuracy, Precision, Recall, F1, ROC_AUC
+Bytes: 404
+
+File: reports/time_based_classification_results.csv
+Rows: 1
+Columns (9): Training_Period, Testing_Period, Training_Rows, Testing_Rows, Accuracy, Precision, Recall, F1, ROC_AUC
+Bytes: 218
+
+File: reports/time_based_regression_results.csv
+Rows: 1
+Columns (6): Training_Period, Testing_Period, MAE, RMSE, R2, Negative_Predictions
+Bytes: 142
+
+File: reports/yearly_sessions.csv
+Rows: 10
+Columns (2): Year, Sessions
+Bytes: 122

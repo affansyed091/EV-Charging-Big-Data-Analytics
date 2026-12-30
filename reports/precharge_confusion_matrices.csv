@@ -1,0 +1,5 @@
+Evaluation,Model,TN,FP,FN,TP
+Random 80-20,Logistic Regression,31554,9743,3992,6594
+Random 80-20,Random Forest,29760,11537,3520,7066
+Train 2011-2019 / Test 2020,Logistic Regression,15315,2286,1245,1251
+Train 2011-2019 / Test 2020,Random Forest,14538,3063,1052,1444

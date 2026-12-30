@@ -1,0 +1,7 @@
+DATASET ROW-COUNT RECONCILIATION
+=======================================================
+The raw dataset and Power BI fact dataset should be compared.
+Raw CSV rows: 259415
+Power BI fact CSV rows: 259411
+Difference (raw minus Power BI): 4
+Investigate the difference before claiming the datasets are identical.

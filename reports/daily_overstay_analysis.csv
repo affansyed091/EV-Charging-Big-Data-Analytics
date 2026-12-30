@@ -1,0 +1,8 @@
+day_name,day_number,total_sessions,overstay_sessions,overstay_rate_percent,average_idle_minutes
+Monday,0,36844,7824,21.24,29.74
+Tuesday,1,39555,8426,21.30,29.27
+Wednesday,2,40461,8798,21.74,29.07
+Thursday,3,40154,8616,21.46,29.34
+Friday,4,40417,8538,21.12,29.43
+Saturday,5,32240,5677,17.61,30.39
+Sunday,6,29624,5033,16.99,27.73

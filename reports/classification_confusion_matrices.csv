@@ -1,0 +1,3 @@
+Model,True_Negatives,False_Positives,False_Negatives,True_Positives
+Logistic Regression,26967,14319,4350,6236
+Random Forest,33976,7310,3708,6878

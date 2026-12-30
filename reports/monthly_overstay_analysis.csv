@@ -1,0 +1,13 @@
+month_number,month_name,total_sessions,overstay_sessions,overstay_rate_percent,average_idle_minutes
+1,January,22973,4538,19.75,28.47
+2,February,22082,4491,20.34,29.05
+3,March,22148,4689,21.17,30.65
+4,April,19775,4209,21.28,29.72
+5,May,21896,4717,21.54,29.71
+6,June,21299,4460,20.94,30.13
+7,July,21449,4541,21.17,30.8
+8,August,21613,4217,19.51,27.24
+9,September,20981,4057,19.34,27.83
+10,October,22955,4633,20.18,29.39
+11,November,21393,4245,19.84,29.07
+12,December,20731,4115,19.85,29.6
